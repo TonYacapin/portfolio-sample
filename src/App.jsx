@@ -1,4 +1,6 @@
 import './App.css';
+import Comp1 from './Comp';
+
 
 function App() {
   return (
@@ -9,6 +11,8 @@ function App() {
           alt="John Doe"
           className="profile-pic"
         />
+
+        <Comp1 />
         <h1>Ton Yacapin</h1>
         <p>Full Stack Developer</p>
       </header>
