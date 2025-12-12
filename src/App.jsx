@@ -9,7 +9,7 @@ function App() {
           alt="John Doe"
           className="profile-pic"
         />
-        <h1>John Doe</h1>
+        <h1>Ton Yacapin</h1>
         <p>Full Stack Developer</p>
       </header>
       <section className="about">
